@@ -1,0 +1,15 @@
+enable_physics: false
+enable_shadow: false
+output:
+- nonviz_sensor
+physics_timestep: 0.004166666666666667
+robot_id: none
+scene_id: empty
+sensor_height: 64
+sensor_width: 64
+show_debug_vis: false
+simulation_mode: headless
+task_type: idle
+use_gpu: false
+use_simple_skybox: true
+vertical_fov: 90

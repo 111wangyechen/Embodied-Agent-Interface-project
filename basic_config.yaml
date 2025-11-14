@@ -1,0 +1,23 @@
+# 基础iGibson配置 - 兼容版
+# 专为不支持GLSL 4.60的环境设计
+
+# 核心设置 - 避免渲染问题
+simulation_mode: 'headless'  # 使用无头模式
+use_gpu: false               # 使用CPU渲染
+
+# 场景和环境
+scene_id: 'empty'            # 使用空场景
+enable_physics: true
+
+# 传感器配置
+sensor_width: 128
+sensor_height: 128
+vertical_fov: 90
+output: ['nonviz_sensor']    # 避免可视化传感器
+
+# 机器人和任务
+task_type: 'idle'            # 简单任务类型
+
+# 兼容性设置
+enable_shadow: false         # 禁用阴影
+use_simple_skybox: true      # 使用简单天空盒

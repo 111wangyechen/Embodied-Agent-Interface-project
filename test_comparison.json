@@ -1,0 +1,969 @@
+{
+  "stats": {
+    "total_samples": 10,
+    "valid_formulas": 10,
+    "error_count": 0,
+    "valid_rate": 1.0
+  },
+  "results": [
+    {
+      "natural_language": "Put one candle, one cheese, one cookie, and one bow into each basket.",
+      "generated_ltl": "put_one",
+      "actual_tl": "forall x0. (not basket_n_01(x0) or forn 1. x1. (not candle_n_01(x1) or inside(x1, x0))) and forall x1. (not candle_n_01(x1) or forn 1. x0. (not basket_n_01(x0) or inside(x1, x0))) and forall x0. (not basket_n_01(x0) or forn 1. x1. (not cheese_n_01(x1) or inside(x1, x0))) and forall x1. (not cheese_n_01(x1) or forn 1. x0. (not basket_n_01(x0) or inside(x1, x0))) and forall x0. (not basket_n_01(x0) or forn 1. x1. (not cookie_n_01(x1) or inside(x1, x0))) and forall x1. (not cookie_n_01(x1) or forn 1. x0. (not basket_n_01(x0) or inside(x1, x0))) and forall x0. (not basket_n_01(x0) or forn 1. x1. (not bow_n_08(x1) or inside(x1, x0))) and forall x1. (not bow_n_08(x1) or forn 1. x0. (not basket_n_01(x0) or inside(x1, x0)))",
+      "is_valid": true,
+      "error_message": "",
+      "semantics": {
+        "original_text": "put one candle, one cheese, one cookie, and one bow into each basket.",
+        "task_type": "简单任务",
+        "actions": [
+          {
+            "type": "未知",
+            "verb": "put",
+            "object": "one",
+            "structure": "动宾结构"
+          },
+          {
+            "type": "未知",
+            "verb": "one",
+            "object": "cheese",
+            "structure": "动宾结构"
+          },
+          {
+            "type": "未知",
+            "verb": "and",
+            "object": "one",
+            "structure": "动宾结构"
+          },
+          {
+            "type": "未知",
+            "verb": "bow",
+            "object": "into",
+            "structure": "动宾结构"
+          },
+          {
+            "type": "未知",
+            "verb": "each",
+            "object": "basket",
+            "structure": "动宾结构"
+          }
+        ],
+        "objects": [
+          {
+            "name": "one",
+            "category": "未知",
+            "position": 4
+          },
+          {
+            "name": "cheese",
+            "category": "未知",
+            "position": 20
+          },
+          {
+            "name": "cookie",
+            "category": "未知",
+            "position": 32
+          },
+          {
+            "name": "into",
+            "category": "未知",
+            "position": 52
+          },
+          {
+            "name": "basket",
+            "category": "未知",
+            "position": 62
+          }
+        ],
+        "temporal_info": [],
+        "conditions": [],
+        "constraints": [],
+        "propositions": [
+          "put_one",
+          "one_cheese",
+          "and_one",
+          "bow_into",
+          "each_basket"
+        ],
+        "structure": "simple"
+      }
+    },
+    {
+      "natural_language": "Check every sweater for lint, make sure none of them are dusty, and put them on the bed.",
+      "generated_ltl": "check_every",
+      "actual_tl": "forall x0. (not sweater_n_01(x0) or (not dusty(x0))) and forall x0. (not sweater_n_01(x0) or ontop(x0, bed.11))",
+      "is_valid": true,
+      "error_message": "",
+      "semantics": {
+        "original_text": "check every sweater for lint, make sure none of them are dusty, and put them on the bed.",
+        "task_type": "简单任务",
+        "actions": [
+          {
+            "type": "未知",
+            "verb": "check",
+            "object": "every",
+            "structure": "动宾结构"
+          },
+          {
+            "type": "未知",
+            "verb": "sweater",
+            "object": "for",
+            "structure": "动宾结构"
+          },
+          {
+            "type": "未知",
+            "verb": "make",
+            "object": "sure",
+            "structure": "动宾结构"
+          },
+          {
+            "type": "未知",
+            "verb": "none",
+            "object": "of",
+            "structure": "动宾结构"
+          },
+          {
+            "type": "未知",
+            "verb": "them",
+            "object": "are",
+            "structure": "动宾结构"
+          },
+          {
+            "type": "未知",
+            "verb": "and",
+            "object": "put",
+            "structure": "动宾结构"
+          },
+          {
+            "type": "未知",
+            "verb": "the",
+            "object": "bed",
+            "structure": "动宾结构"
+          }
+        ],
+        "objects": [
+          {
+            "name": "every",
+            "category": "未知",
+            "position": 6
+          },
+          {
+            "name": "for",
+            "category": "未知",
+            "position": 20
+          },
+          {
+            "name": "sure",
+            "category": "未知",
+            "position": 35
+          },
+          {
+            "name": "on",
+            "category": "未知",
+            "position": 41
+          },
+          {
+            "name": "of",
+            "category": "未知",
+            "position": 45
+          },
+          {
+            "name": "are",
+            "category": "未知",
+            "position": 53
+          },
+          {
+            "name": "put",
+            "category": "未知",
+            "position": 68
+          },
+          {
+            "name": "bed",
+            "category": "未知",
+            "position": 84
+          }
+        ],
+        "temporal_info": [],
+        "conditions": [],
+        "constraints": [],
+        "propositions": [
+          "check_every",
+          "sweater_for",
+          "make_sure",
+          "none_of",
+          "them_are",
+          "and_put",
+          "the_bed"
+        ],
+        "structure": "simple"
+      }
+    },
+    {
+      "natural_language": "Place the books into the carton for storage.",
+      "generated_ltl": "place_the",
+      "actual_tl": "forall x0. (not book_n_02(x0) or inside(x0, carton.66))",
+      "is_valid": true,
+      "error_message": "",
+      "semantics": {
+        "original_text": "place the books into the carton for storage.",
+        "task_type": "简单任务",
+        "actions": [
+          {
+            "type": "未知",
+            "verb": "place",
+            "object": "the",
+            "structure": "动宾结构"
+          },
+          {
+            "type": "未知",
+            "verb": "books",
+            "object": "into",
+            "structure": "动宾结构"
+          },
+          {
+            "type": "未知",
+            "verb": "the",
+            "object": "carton",
+            "structure": "动宾结构"
+          },
+          {
+            "type": "未知",
+            "verb": "for",
+            "object": "storage",
+            "structure": "动宾结构"
+          }
+        ],
+        "objects": [
+          {
+            "name": "the",
+            "category": "未知",
+            "position": 6
+          },
+          {
+            "name": "into",
+            "category": "未知",
+            "position": 16
+          },
+          {
+            "name": "carton",
+            "category": "未知",
+            "position": 25
+          },
+          {
+            "name": "storage",
+            "category": "未知",
+            "position": 36
+          }
+        ],
+        "temporal_info": [],
+        "conditions": [],
+        "constraints": [],
+        "propositions": [
+          "place_the",
+          "books_into",
+          "the_carton",
+          "for_storage"
+        ],
+        "structure": "simple"
+      }
+    },
+    {
+      "natural_language": "Collect all aluminum cans and place them into the bucket.",
+      "generated_ltl": "collect_all",
+      "actual_tl": "forall x0. (not pop_n_02(x0) or inside(x0, bucket.118))",
+      "is_valid": true,
+      "error_message": "",
+      "semantics": {
+        "original_text": "collect all aluminum cans and place them into the bucket.",
+        "task_type": "简单任务",
+        "actions": [
+          {
+            "type": "未知",
+            "verb": "collect",
+            "object": "all",
+            "structure": "动宾结构"
+          },
+          {
+            "type": "未知",
+            "verb": "aluminum",
+            "object": "cans",
+            "structure": "动宾结构"
+          },
+          {
+            "type": "未知",
+            "verb": "and",
+            "object": "place",
+            "structure": "动宾结构"
+          },
+          {
+            "type": "未知",
+            "verb": "them",
+            "object": "into",
+            "structure": "动宾结构"
+          },
+          {
+            "type": "未知",
+            "verb": "the",
+            "object": "bucket",
+            "structure": "动宾结构"
+          }
+        ],
+        "objects": [
+          {
+            "name": "all",
+            "category": "未知",
+            "position": 8
+          },
+          {
+            "name": "cans",
+            "category": "未知",
+            "position": 21
+          },
+          {
+            "name": "place",
+            "category": "未知",
+            "position": 30
+          },
+          {
+            "name": "into",
+            "category": "未知",
+            "position": 41
+          },
+          {
+            "name": "bucket",
+            "category": "未知",
+            "position": 50
+          }
+        ],
+        "temporal_info": [],
+        "conditions": [],
+        "constraints": [],
+        "propositions": [
+          "collect_all",
+          "aluminum_cans",
+          "and_place",
+          "them_into",
+          "the_bucket"
+        ],
+        "structure": "simple"
+      }
+    },
+    {
+      "natural_language": "Use the bucket, soap and broom to clean the stained floor, when you are done, leave the soap in the bucket and place the bucket and broom next to the sink.",
+      "generated_ltl": "use_the",
+      "actual_tl": "not stained(room_floor_bathroom.0) and nextto(bucket.0, sink.28) and inside(soap.0, bucket.0) and nextto(broom.0, sink.28)",
+      "is_valid": true,
+      "error_message": "",
+      "semantics": {
+        "original_text": "use the bucket, soap and broom to clean the stained floor, when you are done, leave the soap in the bucket and place the bucket and broom next to the sink.",
+        "task_type": "简单任务",
+        "actions": [
+          {
+            "type": "未知",
+            "verb": "use",
+            "object": "the",
+            "structure": "动宾结构"
+          },
+          {
+            "type": "未知",
+            "verb": "soap",
+            "object": "and",
+            "structure": "动宾结构"
+          },
+          {
+            "type": "未知",
+            "verb": "broom",
+            "object": "to",
+            "structure": "动宾结构"
+          },
+          {
+            "type": "未知",
+            "verb": "clean",
+            "object": "the",
+            "structure": "动宾结构"
+          },
+          {
+            "type": "未知",
+            "verb": "stained",
+            "object": "floor",
+            "structure": "动宾结构"
+          },
+          {
+            "type": "未知",
+            "verb": "when",
+            "object": "you",
+            "structure": "动宾结构"
+          },
+          {
+            "type": "未知",
+            "verb": "are",
+            "object": "done",
+            "structure": "动宾结构"
+          },
+          {
+            "type": "未知",
+            "verb": "leave",
+            "object": "the",
+            "structure": "动宾结构"
+          },
+          {
+            "type": "未知",
+            "verb": "the",
+            "object": "bucket",
+            "structure": "动宾结构"
+          },
+          {
+            "type": "未知",
+            "verb": "and",
+            "object": "place",
+            "structure": "动宾结构"
+          },
+          {
+            "type": "未知",
+            "verb": "next",
+            "object": "to",
+            "structure": "动宾结构"
+          }
+        ],
+        "objects": [
+          {
+            "name": "the",
+            "category": "未知",
+            "position": 4
+          },
+          {
+            "name": "bucket",
+            "category": "未知",
+            "position": 8
+          },
+          {
+            "name": "and",
+            "category": "未知",
+            "position": 21
+          },
+          {
+            "name": "broom",
+            "category": "未知",
+            "position": 25
+          },
+          {
+            "name": "to",
+            "category": "未知",
+            "position": 31
+          },
+          {
+            "name": "in",
+            "category": "未知",
+            "position": 47
+          },
+          {
+            "name": "floor",
+            "category": "未知",
+            "position": 52
+          },
+          {
+            "name": "you",
+            "category": "未知",
+            "position": 64
+          },
+          {
+            "name": "done",
+            "category": "未知",
+            "position": 72
+          },
+          {
+            "name": "place",
+            "category": "未知",
+            "position": 111
+          },
+          {
+            "name": "sink",
+            "category": "未知",
+            "position": 150
+          }
+        ],
+        "temporal_info": [],
+        "conditions": [],
+        "constraints": [],
+        "propositions": [
+          "use_the",
+          "soap_and",
+          "broom_to",
+          "clean_the",
+          "stained_floor",
+          "when_you",
+          "are_done",
+          "leave_the",
+          "the_bucket",
+          "and_place",
+          "next_to"
+        ],
+        "structure": "simple"
+      }
+    },
+    {
+      "natural_language": "Slice and cook all the strawberries, then seal them inside the jar, remember to freeze the beef.",
+      "generated_ltl": "slice_and",
+      "actual_tl": "forall x0. (not strawberry_n_01(x0) or sliced(x0)) and forall x0. (not strawberry_n_01(x0) or cooked(x0)) and forall x0. (not strawberry_n_01(x0) or inside(x0, jar.64)) and not open(jar.64) and inside(beef.63, fridge.40) and frozen(beef.63)",
+      "is_valid": true,
+      "error_message": "",
+      "semantics": {
+        "original_text": "slice and cook all the strawberries, then seal them inside the jar, remember to freeze the beef.",
+        "task_type": "简单任务",
+        "actions": [
+          {
+            "type": "未知",
+            "verb": "slice",
+            "object": "and",
+            "structure": "动宾结构"
+          },
+          {
+            "type": "未知",
+            "verb": "cook",
+            "object": "all",
+            "structure": "动宾结构"
+          },
+          {
+            "type": "未知",
+            "verb": "the",
+            "object": "strawberries",
+            "structure": "动宾结构"
+          },
+          {
+            "type": "未知",
+            "verb": "then",
+            "object": "seal",
+            "structure": "动宾结构"
+          },
+          {
+            "type": "未知",
+            "verb": "them",
+            "object": "inside",
+            "structure": "动宾结构"
+          },
+          {
+            "type": "未知",
+            "verb": "remember",
+            "object": "to",
+            "structure": "动宾结构"
+          },
+          {
+            "type": "未知",
+            "verb": "freeze",
+            "object": "the",
+            "structure": "动宾结构"
+          }
+        ],
+        "objects": [
+          {
+            "name": "and",
+            "category": "未知",
+            "position": 6
+          },
+          {
+            "name": "all",
+            "category": "未知",
+            "position": 15
+          },
+          {
+            "name": "the",
+            "category": "未知",
+            "position": 19
+          },
+          {
+            "name": "strawberries",
+            "category": "未知",
+            "position": 23
+          },
+          {
+            "name": "seal",
+            "category": "未知",
+            "position": 42
+          },
+          {
+            "name": "inside",
+            "category": "未知",
+            "position": 52
+          },
+          {
+            "name": "jar",
+            "category": "未知",
+            "position": 63
+          },
+          {
+            "name": "to",
+            "category": "未知",
+            "position": 77
+          }
+        ],
+        "temporal_info": [],
+        "conditions": [],
+        "constraints": [],
+        "propositions": [
+          "slice_and",
+          "cook_all",
+          "the_strawberries",
+          "then_seal",
+          "them_inside",
+          "remember_to",
+          "freeze_the"
+        ],
+        "structure": "simple"
+      }
+    },
+    {
+      "natural_language": "Place books 1 through 4 on the shelf, and place books 5 through 8 on the table.",
+      "generated_ltl": "place_books",
+      "actual_tl": "ontop(hardback.0, shelf.19) and ontop(hardback.1, shelf.19) and ontop(hardback.2, shelf.19) and ontop(notebook.0, shelf.19) and ontop(hardback.3, breakfast_table.9) and ontop(notebook.1, breakfast_table.9) and ontop(notebook.2, breakfast_table.9) and ontop(notebook.3, breakfast_table.9)",
+      "is_valid": true,
+      "error_message": "",
+      "semantics": {
+        "original_text": "place books 1 through 4 on the shelf, and place books 5 through 8 on the table.",
+        "task_type": "简单任务",
+        "actions": [
+          {
+            "type": "未知",
+            "verb": "place",
+            "object": "books",
+            "structure": "动宾结构"
+          },
+          {
+            "type": "未知",
+            "verb": "1",
+            "object": "through",
+            "structure": "动宾结构"
+          },
+          {
+            "type": "未知",
+            "verb": "4",
+            "object": "on",
+            "structure": "动宾结构"
+          },
+          {
+            "type": "未知",
+            "verb": "the",
+            "object": "shelf",
+            "structure": "动宾结构"
+          },
+          {
+            "type": "未知",
+            "verb": "and",
+            "object": "place",
+            "structure": "动宾结构"
+          },
+          {
+            "type": "未知",
+            "verb": "books",
+            "object": "5",
+            "structure": "动宾结构"
+          },
+          {
+            "type": "未知",
+            "verb": "through",
+            "object": "8",
+            "structure": "动宾结构"
+          },
+          {
+            "type": "未知",
+            "verb": "on",
+            "object": "the",
+            "structure": "动宾结构"
+          }
+        ],
+        "objects": [
+          {
+            "name": "place",
+            "category": "未知",
+            "position": 0
+          },
+          {
+            "name": "books",
+            "category": "未知",
+            "position": 6
+          },
+          {
+            "name": "through",
+            "category": "未知",
+            "position": 14
+          },
+          {
+            "name": "on",
+            "category": "未知",
+            "position": 24
+          },
+          {
+            "name": "the",
+            "category": "未知",
+            "position": 27
+          },
+          {
+            "name": "shelf",
+            "category": "未知",
+            "position": 31
+          },
+          {
+            "name": "5",
+            "category": "未知",
+            "position": 54
+          },
+          {
+            "name": "8",
+            "category": "未知",
+            "position": 64
+          }
+        ],
+        "temporal_info": [],
+        "conditions": [],
+        "constraints": [],
+        "propositions": [
+          "place_books",
+          "1_through",
+          "4_on",
+          "the_shelf",
+          "and_place",
+          "books_5",
+          "through_8",
+          "on_the"
+        ],
+        "structure": "simple"
+      }
+    },
+    {
+      "natural_language": "Polish all spoons and put them inside the cabinet.",
+      "generated_ltl": "polish_all",
+      "actual_tl": "not dusty(spoon.97) and not dusty(spoon.98) and not dusty(spoon.99) and not dusty(spoon.100) and not inside(rag.101, bottom_cabinet.49) and inside(spoon.97, bottom_cabinet.49) and inside(spoon.98, bottom_cabinet.49) and inside(spoon.99, bottom_cabinet.49) and inside(spoon.100, bottom_cabinet.49)",
+      "is_valid": true,
+      "error_message": "",
+      "semantics": {
+        "original_text": "polish all spoons and put them inside the cabinet.",
+        "task_type": "简单任务",
+        "actions": [
+          {
+            "type": "未知",
+            "verb": "polish",
+            "object": "all",
+            "structure": "动宾结构"
+          },
+          {
+            "type": "未知",
+            "verb": "spoons",
+            "object": "and",
+            "structure": "动宾结构"
+          },
+          {
+            "type": "未知",
+            "verb": "put",
+            "object": "them",
+            "structure": "动宾结构"
+          },
+          {
+            "type": "未知",
+            "verb": "inside",
+            "object": "the",
+            "structure": "动宾结构"
+          }
+        ],
+        "objects": [
+          {
+            "name": "all",
+            "category": "未知",
+            "position": 7
+          },
+          {
+            "name": "and",
+            "category": "未知",
+            "position": 18
+          },
+          {
+            "name": "them",
+            "category": "未知",
+            "position": 26
+          },
+          {
+            "name": "the",
+            "category": "未知",
+            "position": 26
+          }
+        ],
+        "temporal_info": [],
+        "conditions": [],
+        "constraints": [],
+        "propositions": [
+          "polish_all",
+          "spoons_and",
+          "put_them",
+          "inside_the"
+        ],
+        "structure": "simple"
+      }
+    },
+    {
+      "natural_language": "Pack all plates, the dishtowel, books, shirts, and the sweater inside separate cartons.",
+      "generated_ltl": "pack_all",
+      "actual_tl": "exists x0. (not carton_n_02(x0) or ((forall x1. (not plate_n_04(x1) or inside(x1, x0))) and inside(dishtowel.0, x0))) and exists x0. (not carton_n_02(x0) or ((forall x1. (not book_n_02(x1) or inside(x1, x0))) and (forall x1. (not shirt_n_01(x1) or inside(x1, x0))) and inside(sweater.0, x0)))",
+      "is_valid": true,
+      "error_message": "",
+      "semantics": {
+        "original_text": "pack all plates, the dishtowel, books, shirts, and the sweater inside separate cartons.",
+        "task_type": "简单任务",
+        "actions": [
+          {
+            "type": "未知",
+            "verb": "pack",
+            "object": "all",
+            "structure": "动宾结构"
+          },
+          {
+            "type": "未知",
+            "verb": "the",
+            "object": "dishtowel",
+            "structure": "动宾结构"
+          },
+          {
+            "type": "未知",
+            "verb": "and",
+            "object": "the",
+            "structure": "动宾结构"
+          },
+          {
+            "type": "未知",
+            "verb": "sweater",
+            "object": "inside",
+            "structure": "动宾结构"
+          },
+          {
+            "type": "未知",
+            "verb": "separate",
+            "object": "cartons",
+            "structure": "动宾结构"
+          }
+        ],
+        "objects": [
+          {
+            "name": "all",
+            "category": "未知",
+            "position": 5
+          },
+          {
+            "name": "the",
+            "category": "未知",
+            "position": 17
+          },
+          {
+            "name": "dishtowel",
+            "category": "未知",
+            "position": 21
+          },
+          {
+            "name": "inside",
+            "category": "未知",
+            "position": 63
+          },
+          {
+            "name": "cartons",
+            "category": "未知",
+            "position": 79
+          }
+        ],
+        "temporal_info": [],
+        "conditions": [],
+        "constraints": [],
+        "propositions": [
+          "pack_all",
+          "the_dishtowel",
+          "and_the",
+          "sweater_inside",
+          "separate_cartons"
+        ],
+        "structure": "simple"
+      }
+    },
+    {
+      "natural_language": "Clean the stained freezer and remove all food items from the freezer.",
+      "generated_ltl": "clean_the",
+      "actual_tl": "not stained(fridge.20) and forall x0. (not food_n_01(x0) or (not inside(x0, fridge.20)))",
+      "is_valid": true,
+      "error_message": "",
+      "semantics": {
+        "original_text": "clean the stained freezer and remove all food items from the freezer.",
+        "task_type": "简单任务",
+        "actions": [
+          {
+            "type": "未知",
+            "verb": "clean",
+            "object": "the",
+            "structure": "动宾结构"
+          },
+          {
+            "type": "未知",
+            "verb": "stained",
+            "object": "freezer",
+            "structure": "动宾结构"
+          },
+          {
+            "type": "未知",
+            "verb": "and",
+            "object": "remove",
+            "structure": "动宾结构"
+          },
+          {
+            "type": "未知",
+            "verb": "all",
+            "object": "food",
+            "structure": "动宾结构"
+          },
+          {
+            "type": "未知",
+            "verb": "items",
+            "object": "from",
+            "structure": "动宾结构"
+          },
+          {
+            "type": "未知",
+            "verb": "the",
+            "object": "freezer",
+            "structure": "动宾结构"
+          }
+        ],
+        "objects": [
+          {
+            "name": "the",
+            "category": "未知",
+            "position": 6
+          },
+          {
+            "name": "freezer",
+            "category": "未知",
+            "position": 18
+          },
+          {
+            "name": "remove",
+            "category": "未知",
+            "position": 30
+          },
+          {
+            "name": "food",
+            "category": "未知",
+            "position": 41
+          },
+          {
+            "name": "from",
+            "category": "未知",
+            "position": 52
+          }
+        ],
+        "temporal_info": [],
+        "conditions": [],
+        "constraints": [],
+        "propositions": [
+          "clean_the",
+          "stained_freezer",
+          "and_remove",
+          "all_food",
+          "items_from",
+          "the_freezer"
+        ],
+        "structure": "simple"
+      }
+    }
+  ]
+}
